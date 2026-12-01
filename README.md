@@ -1,1 +1,1 @@
-non functional prototype for apartment comparison projekt
+non functional quick prototype for apartment comparison projekt
